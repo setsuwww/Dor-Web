@@ -1,4 +1,12 @@
 <script lang="ts">
+    const site = {
+        name: 'Dor.',
+        title: 'Dor. — CLI API-Tester',
+        description: 'CLI API-Tester.',
+        url: 'https://dorv1.vercel.app',
+        image: 'https://dorv1.vercel.app/og-cover.png'
+    };
+
     import { onMount } from "svelte";
     import Documentation from "./lib/pages/Documentation.svelte";
     import Navbar from "./lib/components/Navbar.svelte";
@@ -29,6 +37,21 @@
         return () => window.removeEventListener("popstate", handlePopState);
     });
 </script>
+
+<svelte:head>
+  <title>{site.title}</title>
+  <meta name="description" content={site.description} />
+
+  <meta property="og:title" content={site.title} />
+  <meta property="og:description" content={site.description} />
+  <meta property="og:url" content={site.url} />
+  <meta property="og:image" content={site.image} />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={site.title} />
+  <meta name="twitter:description" content={site.description} />
+  <meta name="twitter:image" content={site.image} />
+</svelte:head>
 
 {#if pathname.startsWith("/documentation")}
     <Documentation {repo_url} on_back_home={() => navigate("/")} />
