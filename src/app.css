@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "InstrumentSans";
+  src: url("/fonts/InstrumentSans-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GoogleSansCode";
+  src: url("/fonts/GoogleSansCode-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ==========================================================================
+2. PRIMITIVE PALETTE TOKENS (Luxury Neutral & Brand Scales)
+   ========================================================================== */
+:root {
+  color-scheme: light;
+
+  /* SNOW — Crisp Cool Whites (Anti-Harsh) */
+  --snow-pure: #ffffff;
+  --snow-50: #f8fafc;   /* Latar kanvas utama terang */
+  --snow-100: #f1f5f9;  /* Permukaan kartu lembut */
+  --snow-200: #e2e8f0;  /* Border & hover halus */
+  --snow-300: #cbd5e1;  /* Border fokus */
+
+  /* CHARCOAL — Luxury Architectural Grays */
+  --charcoal-300: #94a3b8;
+  --charcoal-400: #64748b; /* Muted / metadata */
+  --charcoal-500: #475569; /* Teks sekunder terang */
+  --charcoal-600: #323640; /* Border fokus gelap */
+  --charcoal-700: #23262e; /* Border halus gelap */
+  --charcoal-800: #1c1f24; /* Surface hover gelap */
+  --charcoal-900: #14161a; /* Elevated dark panel */
+
+  /* VOID — Deep Obsidian & Luxury Blacks */
+  --void-900: #0f172a;  /* Teks utama di mode terang (soft ink) */
+  --void-950: #0b0c0e;  /* Deep charcoal canvas */
+  --void-pure: #050507; /* Showroom / Hero obsidian black */
+
+  /* FIRE — Brand Accent (Tangerine / Signal Orange untuk dor.) */
+  --fire-50: #fff7ed;
+  --fire-100: #ffedd5;
+  --fire-200: #fed7aa;
+  --fire-300: #fdba74;
+  --fire-400: #ff8c42;
+  --fire-500: #ff6b1a;
+  --fire-600: #ea580c;
+  --fire-700: #c84600;
+  --fire-800: #9a3412;
+  --fire-900: #7c2d12;
+  --fire-950: #431407;
+
+  /* ========================================================================
+3. SEMANTIC TOKENS — DEFAULT LIGHT MODE (MODERN CRISP)
+     ======================================================================== */
+  --bg-canvas: var(--snow-50);
+  --bg-surface: var(--snow-100);
+  --bg-surface-hover: var(--snow-200);
+
+  --border-subtle: var(--snow-200);
+  --border-strong: var(--snow-300);
+
+  --text-primary: var(--void-900);
+  --text-secondary: var(--charcoal-500);
+  --text-muted: var(--charcoal-400);
+
+  --accent: var(--fire-500);
+  --accent-hover: var(--fire-600);
+  --accent-subtle: var(--fire-50);
+  --accent-ink: var(--snow-pure);
+
+  /* Radii & Motion */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --transition-fast: 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ==========================================================================
+4. SEMANTIC OVERRIDES — DARK MODE (.theme-dark)
+   ========================================================================== */
+.theme-dark {
+  color-scheme: dark;
+
+  --bg-canvas: var(--void-950);
+  --bg-surface: var(--charcoal-900);
+  --bg-surface-hover: var(--charcoal-800);
+
+  --border-subtle: var(--charcoal-700);
+  --border-strong: var(--charcoal-600);
+
+  --text-primary: var(--snow-100);
+  --text-secondary: var(--charcoal-300);
+  --text-muted: var(--charcoal-400);
+
+  --accent: var(--fire-400);
+  --accent-hover: var(--fire-500);
+  --accent-subtle: var(--fire-950);
+  --accent-ink: var(--void-950);
+}
+
+/* ==========================================================================
+5. TAILWIND v4 THEME MAPPING
+   ========================================================================== */
+@theme inline {
+  /* Snow Scale */
+  --color-snow-pure: var(--snow-pure);
+  --color-snow-50: var(--snow-50);
+  --color-snow-100: var(--snow-100);
+  --color-snow-200: var(--snow-200);
+  --color-snow-300: var(--snow-300);
+
+  /* Charcoal Scale */
+  --color-charcoal-300: var(--charcoal-300);
+  --color-charcoal-400: var(--charcoal-400);
+  --color-charcoal-500: var(--charcoal-500);
+  --color-charcoal-600: var(--charcoal-600);
+  --color-charcoal-700: var(--charcoal-700);
+  --color-charcoal-800: var(--charcoal-800);
+  --color-charcoal-900: var(--charcoal-900);
+
+  /* Void Scale */
+  --color-void-900: var(--void-900);
+  --color-void-950: var(--void-950);
+  --color-void-pure: var(--void-pure);
+
+  /* Fire Scale (Primary Brand Accent) */
+  --color-fire-50: var(--fire-50);
+  --color-fire-100: var(--fire-100);
+  --color-fire-200: var(--fire-200);
+  --color-fire-300: var(--fire-300);
+  --color-fire-400: var(--fire-400);
+  --color-fire-500: var(--fire-500);
+  --color-fire-600: var(--fire-600);
+  --color-fire-700: var(--fire-700);
+  --color-fire-800: var(--fire-800);
+  --color-fire-900: var(--fire-900);
+  --color-fire-950: var(--fire-950);
+
+  /* Optional legacy alias (hapus jika sudah tidak dipakai) */
+  --color-azure-400: var(--fire-400);
+  --color-azure-500: var(--fire-500);
+  --color-azure-600: var(--fire-600);
+
+  /* Semantic Aliases */
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-surface-hover: var(--bg-surface-hover);
+  --color-subtle: var(--border-subtle);
+  --color-strong: var(--border-strong);
+  --color-primary: var(--text-primary);
+  --color-secondary: var(--text-secondary);
+  --color-muted: var(--text-muted);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-subtle: var(--accent-subtle);
+  --color-accent-ink: var(--accent-ink);
+
+  /* Typography Families */
+  --font-display: "InstrumentSans", sans-serif;
+  --font-heading: "InstrumentSans", sans-serif;
+  --font-sans: "InstrumentSans", sans-serif;
+  --font-mono: "GoogleSansCode", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii */
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+}
+
+/* ==========================================================================
+6. BASE STYLES & TYPOGRAPHY
+   ========================================================================== */
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+p, span {
+  font-family: var(--font-sans);
+}
+
+code, pre, kbd, samp {
+  font-family: var(--font-mono);
+}
