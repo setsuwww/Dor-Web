@@ -1,8 +1,8 @@
 <script lang="ts">
     const site = {
         name: 'Dor.',
-        title: 'Dor. — CLI API-Tester',
-        description: 'CLI API-Tester.',
+        title: 'Dor. — Test endpoints. Skip the setup.',
+        description: 'Test endpoints. Skip the setup.',
         url: 'https://dorv1.vercel.app',
         image: 'https://dorv1.vercel.app/og-cover.png'
     };
