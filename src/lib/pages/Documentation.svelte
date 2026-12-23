@@ -183,7 +183,7 @@ Get-FileHash .\\dor-win-x64.zip -Algorithm SHA256
       </div>
 
       <h1 class="mt-6 text-4xl font-bold tracking-tight sm:text-5xl">
-        Dokumentasi <span class="text-fire-400">dor.</span>
+        Dokumentasi <span class="text-fire-400">Dor.</span>
       </h1>
       <p class="mt-4 max-w-2xl text-base text-charcoal-300 sm:text-lg">
         Referensi ringkas untuk memindai folder API, membaca manifest lokal tanpa database, dan memverifikasi rilis CLI secara aman.
@@ -224,7 +224,7 @@ Get-FileHash .\\dor-win-x64.zip -Algorithm SHA256
             <h2 class="text-2xl font-bold tracking-tight">Quickstart</h2>
           </div>
           <p class="text-sm leading-relaxed text-charcoal-300">
-            Alur kerja <span class="font-mono text-fire-400">dor.</span> sengaja dibuat dua langkah: scan sekali untuk membuat indeks lokal, lalu tembak endpoint dari terminal.
+            Alur kerja <span class="font-mono text-fire-400">Dor.</span> sengaja dibuat dua langkah: scan sekali untuk membuat indeks lokal, lalu tembak endpoint dari terminal.
           </p>
 
           <div class="overflow-hidden rounded-sm border border-charcoal-700 bg-charcoal-900">
@@ -285,7 +285,7 @@ Get-FileHash .\\dor-win-x64.zip -Algorithm SHA256
             <h2 class="text-2xl font-bold tracking-tight">Manifest & Config</h2>
           </div>
           <p class="text-sm leading-relaxed text-charcoal-300">
-            <span class="font-mono text-fire-400">dor.</span> tidak memakai database. Hasil scan disimpan di <code class="text-snow-100">.dor/manifest.json</code> lengkap dengan <code class="text-snow-100">file_hash</code> agar CLI bisa mendeteksi endpoint yang berubah.
+            <span class="font-mono text-fire-400">Dor.</span> tidak memakai database. Hasil scan disimpan di <code class="text-snow-100">.dor/manifest.json</code> lengkap dengan <code class="text-snow-100">file_hash</code> agar CLI bisa mendeteksi endpoint yang berubah.
           </p>
 
           <div class="overflow-hidden rounded-sm border border-charcoal-700 bg-charcoal-900">

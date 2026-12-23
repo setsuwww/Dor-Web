@@ -224,17 +224,17 @@
                     class="flex items-center gap-1.5 select-none"
                 >
                     <span
-                        class="h-3 w-3 bg-[#ff5f56]/85 ring-1 ring-inset ring-black/20"
+                        class="h-2 w-2 bg-[#ff5f56]/85 ring-1 ring-inset ring-black/20"
                     ></span>
                     <span
-                        class="h-3 w-3 bg-[#ffbd2e]/85 ring-1 ring-inset ring-black/20"
+                        class="h-2 w-2 bg-[#ffbd2e]/85 ring-1 ring-inset ring-black/20"
                     ></span>
                     <span
-                        class="h-3 w-3 bg-[#27c93f]/85 ring-1 ring-inset ring-black/20"
+                        class="h-2 w-2 bg-[#27c93f]/85 ring-1 ring-inset ring-black/20"
                     ></span>
                 </div>
                 <span class="font-mono text-xs text-charcoal-300">
-                    bash — <span class="text-fire-400">dor.</span>
+                    bash — <span class="text-fire-400">Dor.</span>
                 </span>
             </div>
 

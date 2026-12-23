@@ -11,7 +11,7 @@
   let install_tabs = $derived([
     { tab_id: 'winget', tab_label: 'WinGet', install_command: 'winget install dor' },
     { tab_id: 'scoop', tab_label: 'Scoop', install_command: 'scoop install dor' },
-    { tab_id: 'dotnet', tab_label: '.NET Tool', install_command: 'dotnet tool install --global dor.cli' },
+    { tab_id: 'dotnet', tab_label: '.NET Tool', install_command: 'dotnet tool install --global Dor.cli' },
     { tab_id: 'release', tab_label: 'GitHub Release', install_command: `${repo_url}/releases/latest` },
   ])
 
@@ -349,8 +349,8 @@
       class="mt-6 max-w-xl text-lg text-charcoal-300"
     >
       {t(
-        'dor. memindai endpoint di proyek Anda lalu langsung mengetesnya. Tanpa config, tanpa effort, tanpa database.',
-        'dor. scans endpoints in your project and tests them right away. No config, no effort, no database.',
+        'Dor. memindai endpoint di proyek Anda lalu langsung mengetesnya. Tanpa config, tanpa effort, tanpa database.',
+        'Dor. scans endpoints in your project and tests them right away. No config, no effort, no database.',
       )}
     </p>
 
@@ -360,7 +360,7 @@
     >
       <div
         role="tablist"
-        aria-label={t('Metode instalasi dor.', 'dor. installation methods')}
+        aria-label={t('Metode instalasi Dor.', 'Dor. installation methods')}
         class="flex overflow-x-auto border-b border-charcoal-700 bg-void-950/60"
       >
         {#each install_tabs as tab (tab.tab_id)}
